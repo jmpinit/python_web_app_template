@@ -1,0 +1,9 @@
+# Local Python envs and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Cookiecutter scratch outputs (optional)
+*.egg-info/
